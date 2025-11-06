@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_wizard_answer">
+    <sys_wizard_answer action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <answer>New Requests</answer>
+        <button_label/>
+        <dependent_value/>
+        <element/>
+        <name>Requests</name>
+        <next_question/>
+        <order>100</order>
+        <payload_name/>
+        <question display_value="Task" name="Task">4f2d519d30203210559066cad9e2526e</question>
+        <roles/>
+        <script/>
+        <sys_class_name>sys_wizard_answer</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-04 11:36:27</sys_created_on>
+        <sys_id>30f17378c3cdb2106b4070edd40131b6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Requests</sys_name>
+        <sys_package display_value="Moranguinho Delivery" source="x_1554477_mor">f4a0b3b4c38db2106b4070edd40131c8</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Moranguinho Delivery">f4a0b3b4c38db2106b4070edd40131c8</sys_scope>
+        <sys_update_name>sys_wizard_answer_30f17378c3cdb2106b4070edd40131b6</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-04 11:36:27</sys_updated_on>
+        <table/>
+        <target_url>x_1554477_mor_requests.do</target_url>
+        <type>1</type>
+    </sys_wizard_answer>
+</record_update>

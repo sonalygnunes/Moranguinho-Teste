@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module">
+    <sys_app_module action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <application display_value="Moranguinho Delivery">6172b378c3cdb2106b4070edd40131e9</application>
+        <assessment/>
+        <device_type/>
+        <filter/>
+        <hint>clique aqui</hint>
+        <homepage/>
+        <image/>
+        <link_type>DIRECT</link_type>
+        <map_page/>
+        <mobile_title>Acesse aqui o reclame aqui</mobile_title>
+        <mobile_view_name>Mobile</mobile_view_name>
+        <name/>
+        <order>1000</order>
+        <override_menu_roles>true</override_menu_roles>
+        <query>https://wayground.com/admin/quiz/690b29f1fec4f1a46b661c6d</query>
+        <report/>
+        <require_confirmation>true</require_confirmation>
+        <roles>x_1554477_mor.admin</roles>
+        <sys_class_name>sys_app_module</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-05 11:17:17</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>05c67c5dc30576106b4070edd40131ac</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Reclame aqui</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Moranguinho Delivery" source="x_1554477_mor">f4a0b3b4c38db2106b4070edd40131c8</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Moranguinho Delivery">f4a0b3b4c38db2106b4070edd40131c8</sys_scope>
+        <sys_update_name>sys_app_module_05c67c5dc30576106b4070edd40131ac</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-05 11:18:42</sys_updated_on>
+        <timeline_page/>
+        <title>Reclame aqui</title>
+        <uncancelable>false</uncancelable>
+        <view_name/>
+        <window_name/>
+    </sys_app_module>
+</record_update>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-04 11:36:30</sys_created_on>
+        <sys_id>a5f1b378c3cdb2106b4070edd40131d4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1554477_mor_requests.x_1554477_mor.user</sys_name>
+        <sys_package display_value="Moranguinho Delivery" source="x_1554477_mor">f4a0b3b4c38db2106b4070edd40131c8</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Moranguinho Delivery">f4a0b3b4c38db2106b4070edd40131c8</sys_scope>
+        <sys_security_acl display_value="x_1554477_mor_requests">a1f1b378c3cdb2106b4070edd40131cf</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_a5f1b378c3cdb2106b4070edd40131d4</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-04 11:36:30</sys_updated_on>
+        <sys_user_role display_value="x_1554477_mor.user" name="x_1554477_mor.user">ebb03f74c3cdb2106b4070edd4013106</sys_user_role>
+    </sys_security_acl_role>
+</record_update>
